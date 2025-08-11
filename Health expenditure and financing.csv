@@ -1,0 +1,80 @@
+﻿Country,Year,Health Expenditure (% of GDP),Notes
+United States,2015,16.402,
+United States,2016,16.692,
+United States,2017,16.638,
+United States,2018,16.513,
+United States,2019,16.545,
+United States,2020,18.516,Pandemic peak
+United States,2021,17.352,
+United States,2022,16.529,
+United States,2023,16.694,
+United States,2024,17.160,Provisional
+Germany,2015,10.923,
+Germany,2016,10.971,
+Germany,2017,11.051,
+Germany,2018,11.184,
+Germany,2019,11.428,
+Germany,2020,12.468,Pandemic increase
+Germany,2021,12.724,Peak
+Germany,2022,12.447,
+Germany,2023,11.744,
+Germany,2024,12.267,Provisional
+France,2015,11.500,
+France,2016,11.570,
+France,2017,11.449,
+France,2018,11.308,
+France,2019,11.171,
+France,2020,12.129,Pandemic increase
+France,2021,12.249,Peak
+France,2022,11.835,
+France,2023,11.503,
+France,2024,11.521,Estimated
+Canada,2015,10.764,
+Canada,2016,11.056,
+Canada,2017,10.924,
+Canada,2018,10.923,
+Canada,2019,11.048,
+Canada,2020,13.017,Sharp pandemic spike
+Canada,2021,12.381,"""Definition differs"""
+Canada,2022,11.081,"""Definition differs"""
+Canada,2023,11.187,
+Canada,2024,11.298,Provisional
+Japan,2015,10.750,
+Japan,2016,10.659,
+Japan,2017,10.656,
+Japan,2018,10.740,
+Japan,2019,10.970,
+Japan,2020,11.446,
+Japan,2021,12.118,
+Japan,2022,12.322,
+Japan,2023,10.740,
+Japan,2024,10.625,Provisional
+Sweden,2015,10.933,
+Sweden,2016,10.982,
+Sweden,2017,11.027,
+Sweden,2018,11.131,
+Sweden,2019,10.961,
+Sweden,2020,11.183,
+Sweden,2021,11.214,
+Sweden,2022,11.198,
+Sweden,2023,11.278,Provisional
+Chile,2015,8.351,
+Chile,2016,8.558,
+Chile,2017,9.091,
+Chile,2018,9.150,
+Chile,2019,9.310,
+Chile,2020,9.697,
+Chile,2021,9.725,
+Chile,2022,10.005,
+Chile,2023,10.175,
+Chile,2024,10.531,Provisional
+Türkiye (Turkey),2015,4.117,
+Türkiye (Turkey),2016,4.285,
+Türkiye (Turkey),2017,4.180,
+Türkiye (Turkey),2018,4.121,
+Türkiye (Turkey),2019,4.360,
+Türkiye (Turkey),2020,4.616,Pandemic increase
+Türkiye (Turkey),2021,4.561,
+Türkiye (Turkey),2022,3.703,Unusual drop
+Türkiye (Turkey),2023,4.275,
+Türkiye (Turkey),2024,4.684,Provisional
